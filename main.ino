@@ -38,11 +38,11 @@ DHT dht(DHTPIN, DHTTYPE);
 
 int mode = -1;
 
-const char* ssid = "IOT";
-const char* password = "12345678";
+const char* ssid = "ENTER YOUR SSID";
+const char* password = "ENTER YOUR PASSWORD";
 
 const char* mqtt_server = "mqtt.thingsboard.cloud";
-const char* token = "zqqoKDir4730zTRtpsQ8";
+const char* token = "ENTER YOUR ACCESS TOKEN";
 const char apn[] = "airtelgprs.com";
 
 
